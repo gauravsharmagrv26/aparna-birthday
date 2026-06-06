@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Aparna ❤️</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: 'Trebuchet MS', sans-serif;
+    min-height:100vh;
+    background:
+    radial-gradient(circle, rgba(0,0,0,0.15) 1px, transparent 1px);
+    background-size:12px 12px;
+    background-color:#ffe066;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+}
+
+.container{ max-width:1200px; width:100%; display:grid; grid-template-columns:1fr 2fr 1fr; gap:20px; position:relative; z-index:10; }
+
+.panel{
+    border:6px solid #000;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:10px 10px 0 #000;
+}
+
+.left-panel{
+    background:#35d0ff;
+    position:relative;
+}
+
+.right-panel{
+    background:#ff6b6b;
+    padding:15px;
+}
+
+.center-panel{
+    background:white;
+    padding:20px;
+    text-align:center;
+}
+
+.comic-box{
+    background:#ffdd00;
+    border:4px solid #000;
+    padding:15px;
+    margin-bottom:20px;
+    font-weight:bold;
+    text-transform:uppercase;
+    box-shadow:5px 5px 0 #000;
+}
+
+.action{
+    font-size:3rem;
+    font-weight:900;
+    text-align:center;
+    color:#ff0000;
+    background:#fff200;
+    border:5px solid #000;
+    margin:15px 0;
+    padding:20px;
+    transform:rotate(-5deg);
+    text-shadow:3px 3px #fff;
+}
+
+.action:nth-child(2){
+    background:#00d4ff;
+    transform:rotate(4deg);
+}
+
+.action:nth-child(3){
+    background:#ff9f1c;
+    transform:rotate(-3deg);
+}
+
+.photo{
+    width:100%;
+    max-width:450px;
+    border:8px solid #000;
+    border-radius:15px;
+    margin:15px auto;
+    display:block;
+}
+
+h1{
+    font-size:3rem;
+    color:#ff006e;
+    text-shadow:3px 3px #000;
+    margin-bottom:15px;
+}
+
+.message{
+    background:#f8f9fa;
+    border:4px solid #000;
+    border-radius:15px;
+    padding:20px;
+    margin-top:15px;
+    font-size:1.1rem;
+    line-height:1.8;
+}
+
+.signature{
+    margin-top:20px;
+    font-size:1.4rem;
+    font-weight:bold;
+    color:#ff006e;
+}
+
+.heart{
+    font-size:3rem;
+    animation:beat 1s infinite;
+}
+
+@keyframes beat{
+    50%{
+        transform:scale(1.2);
+    }
+}
+/* Floating Hearts */
+
+.floating-hearts{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    pointer-events:none;
+    overflow:hidden;
+    z-index:1;
+}
+
+.floating-hearts span{
+    position:absolute;
+    bottom:-100px;
+    font-size:2rem;
+    animation:floatUp 10s linear infinite;
+}
+
+.floating-hearts span:nth-child(1){left:10%;animation-delay:0s;}
+.floating-hearts span:nth-child(2){left:25%;animation-delay:2s;}
+.floating-hearts span:nth-child(3){left:40%;animation-delay:4s;}
+.floating-hearts span:nth-child(4){left:60%;animation-delay:1s;}
+.floating-hearts span:nth-child(5){left:80%;animation-delay:3s;}
+.floating-hearts span:nth-child(6){left:90%;animation-delay:5s;}
+
+@keyframes floatUp{
+    0%{
+        transform:translateY(0) rotate(0deg);
+        opacity:0;
+    }
+    20%{
+        opacity:1;
+    }
+    100%{
+        transform:translateY(-120vh) rotate(360deg);
+        opacity:0;
+    }
+}
+
+/* Glowing Title */
+
+h1{
+    font-size:3rem;
+    color:#ff006e;
+    text-shadow:
+    0 0 10px #ff006e,
+    0 0 20px #ff006e,
+    3px 3px #000;
+    margin-bottom:15px;
+    animation:glow 2s infinite alternate;
+}
+
+@keyframes glow{
+    from{
+        filter:brightness(1);
+    }
+    to{
+        filter:brightness(1.4);
+    }
+}
+
+/* Cake Animation */
+
+.cake{
+    font-size:4rem;
+    margin-bottom:15px;
+    animation:bounce 1.5s infinite;
+}
+
+@keyframes bounce{
+    0%,100%{
+        transform:translateY(0);
+    }
+    50%{
+        transform:translateY(-15px);
+    }
+}
+
+/* Photo Hover */
+
+.photo{
+    width:100%;
+    max-width:450px;
+    border:8px solid #000;
+    border-radius:15px;
+    margin:15px auto;
+    display:block;
+    transition:all .5s ease;
+}
+
+.photo:hover{
+    transform:scale(1.06) rotate(2deg);
+    box-shadow:0 0 30px #ff006e;
+}
+
+/* Comic Panel Pulse */
+
+.action{
+    font-size:3rem;
+    font-weight:900;
+    text-align:center;
+    color:#ff0000;
+    background:#fff200;
+    border:5px solid #000;
+    margin:15px 0;
+    padding:20px;
+    text-shadow:3px 3px #fff;
+    animation:pulse 2s infinite;
+}
+
+@keyframes pulse{
+    0%,100%{
+        transform:scale(1);
+    }
+    50%{
+        transform:scale(1.08);
+    }
+}
+
+@media (max-width: 900px) {
+
+    body{
+        padding:10px;
+        align-items:flex-start;
+    }
+
+    .container{
+        grid-template-columns:1fr;
+        width:100%;
+        gap:15px;
+    }
+
+    .panel{
+        width:100%;
+    }
+
+    .left-panel{
+        padding:15px;
+    }
+
+    .right-panel{
+        padding:15px;
+    }
+
+    h1{
+        font-size:2rem;
+        line-height:1.2;
+    }
+
+    .comic-box{
+        font-size:1rem;
+        padding:12px;
+    }
+
+    .action{
+        font-size:1.7rem;
+        padding:12px;
+        margin:10px 0;
+    }
+
+    .message{
+        font-size:1rem;
+        line-height:1.6;
+        padding:15px;
+    }
+
+    .signature{
+        font-size:1.15rem;
+    }
+
+    .photo{
+        width:100%;
+        max-width:100%;
+        height:auto;
+    }
+
+    .heart{
+        font-size:2.5rem;
+    }
+
+    .cake{
+        font-size:3rem;
+    }
+
+    .floating-hearts span{
+        font-size:1.5rem;
+    }
+}
+
+@media (max-width: 480px) {
+
+    body{
+        padding:5px;
+    }
+
+    h1{
+        font-size:1.6rem;
+    }
+
+    .comic-box{
+        font-size:0.9rem;
+    }
+
+    .action{
+        font-size:1.3rem;
+        padding:10px;
+    }
+
+    .message{
+        font-size:0.95rem;
+        padding:12px;
+    }
+
+    .signature{
+        font-size:1rem;
+    }
+
+    .cake{
+        font-size:2.5rem;
+    }
+}
+
+</style>
+</head>
+<body>
+
+
+<div class="floating-hearts">
+    <span>❤️</span>
+    <span>💕</span>
+    <span>💖</span>
+    <span>💗</span>
+    <span>💘</span>
+    <span>❤️</span>
+</div>
+
+<div class="container">
+
+    <div class="panel left-panel">
+        <div class="comic-box">
+            THE MOST BEAUTIFUL GIRL IN THE WORLD...
+            APARNA ❤️
+        </div>
+
+        <div class="action">POW!</div>
+        <div class="action">LOVE!</div>
+        <div class="action">WOW!</div>
+    </div>
+
+    <div class="panel center-panel">
+
+        <div class="heart">❤️</div>
+
+        <h1>HAPPY BIRTHDAY APARNA!</h1>
+
+        <!-- Replace with your photo -->
+        <img src="image_01.jpg" alt="Gaurav & Aparna" class="photo">
+
+        <div class="message">
+          <p id="typewriter"></p>
+
+            <br>
+
+            <p>
+                Today isn't just another day...
+                it's the day my favorite person was born.
+            </p>
+
+            <br>
+
+            <p>
+                Thank you for every smile, every laugh,
+                every memory, and every beautiful moment
+                we've shared together.
+            </p>
+
+            <br>
+
+            <p>
+                You make my life brighter, happier,
+                and more meaningful than I ever imagined.
+            </p>
+
+            <br>
+
+            <p>
+                I wish you endless happiness, success,
+                adventures, and all the love in the world.
+            </p>
+
+            <br>
+
+            <p>
+                Happy Birthday to the girl who owns
+                my heart. ❤️
+            </p>
+
+            <div class="signature">
+                Yours,<br>
+                Gaurav ❤️
+            </div>
+        </div>
+
+    </div>
+
+    <div class="panel right-panel">
+        <div class="action">THWIP!</div>
+        <div class="action">BOOM!</div>
+        <div class="action">HAPPY B'DAY!</div>
+    </div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.2/dist/confetti.browser.min.js"></script>
+
+<script>
+
+/* Typewriter */
+
+const text = "My Dearest Aparna ❤️";
+let i = 0;
+
+function typeWriter(){
+    if(i < text.length){
+        document.getElementById("typewriter").innerHTML += text.charAt(i);
+        i++;
+        setTimeout(typeWriter,100);
+    }
+}
+
+typeWriter();
+
+/* Confetti Blast */
+
+window.onload = () => {
+
+    confetti({
+        particleCount:250,
+        spread:180,
+        origin:{y:0.6}
+    });
+
+    setTimeout(() => {
+        confetti({
+            particleCount:150,
+            spread:120
+        });
+    },1500);
+
+};
+
+</script>
+
+
+</body>
+</html>
+
